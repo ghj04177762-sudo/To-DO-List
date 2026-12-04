@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app-container">
+      <!-- 상단 헤더 및 상태 요약 -->
+      <header class="app-header">
+        <div class="header-top">
+          <h1 id="title">미리 알림</h1>
+          <span id="todoCount" class="count-badge">0 / 0</span>
+        </div>
+        <p id="message">오늘의 할 일을 깔끔하게 관리해 보세요.</p>
+      </header>
+
+      <!-- 입력 영역 -->
+      <section class="input-group">
+        <input
+          id="todoInput"
+          type="text"
+          placeholder="새로운 할 일 입력..."
+          onkeypress="if(event.key === 'Enter') addTodo()"
+        />
+        <button id="addBtn" onclick="addTodo()">추가</button>
+      </section>
+
+      <!-- 할 일 목록 -->
+      <ul id="todoList" class="todo-list"></ul>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
